@@ -1,8 +1,3 @@
-##### Authentification
-Ajouter `/unsecure` devant tous les urls pour éviter d'avoir à passer un token d'accès.
-
-Ex: GET `/search/users` devient GET `/unsecure/search/users`
-
 ##### Se connecter/déconnecter
 - [<code>POST</code> /login](https://github.com/wfortin/UBeat/wiki/2.1-Se-connecter-d%C3%A9connecter#post-login)
 - [<code>POST</code> /logout](https://github.com/wfortin/UBeat/wiki/2.1-Se-connecter-d%C3%A9connecter#get-logout)
@@ -43,3 +38,12 @@ Ex: GET `/search/users` devient GET `/unsecure/search/users`
 - [<code>PUT</code> /playlists/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#put-playlistsid)
 - [<code>POST</code> /playlists/:id/tracks](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#post-playlistsidtracks)
 - [<code>DELETE</code> /playlists/:playlistId/tracks/:trackId](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#delete-playlistsplaylistidtrackstrackid)
+
+##### Authentification
+Tous les appels sécurisés nécessitent le header `Authentication`.
+
+Ex: `"Authorization": <TOKEN>` ou `Authorization: Bearer <TOKEN>`
+
+Ajouter `/unsecure` devant tous les urls pour éviter d'avoir à passer un token d'accès.
+
+Ex: GET `/search/users` devient GET `/unsecure/search/users`
