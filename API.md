@@ -13,12 +13,12 @@
 - [<code>GET</code> /restaurants/:id](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-restaurantsid)
 
 ##### Utilisateurs
-- [<code>GET</code> /users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-users)
-- [<code>GET</code> /users/:id](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-usersid)
-- [<code>GET</code> /users/:id/favorites](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
-- [<code>GET</code> /search/users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-searchuser)
-- [<code>POST</code> /follow](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#post-follow)
-- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#delete-followid)
+- [<code>GET</code> /users](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-users)
+- [<code>GET</code> /users/:id](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-user)
+- [<code>GET</code> /users/:id/favorites](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-user-favorites)
+- [<code>GET</code> /search/users](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-searchuser)
+- [<code>POST</code> /follow](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#post-user-follow)
+- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#delete-user-follow)
 
 ##### Visites de restaurants
 
