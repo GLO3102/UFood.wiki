@@ -30,12 +30,13 @@
 - [<code>POST</code> /users/:id/restaurants/:id/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
 
 ##### Listes de restaurants favoris
-- [<code>GET</code> /favorites](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#get-playlists)
-- [<code>GET</code> /favorites/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#get-playlistsid)
-- [<code>POST</code> /favorites](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#post-playlists)
-- [<code>PUT</code> /favorites/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#put-playlistsid)
-- [<code>POST</code> /favorites/:id/restaurants](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#post-playlistsidtracks)
-- [<code>DELETE</code> /favorites/:id/restaurants/:id](https://github.com/GLO3102/UBeat/wiki/2.8-Playlists#delete-playlistsplaylistidtrackstrackid)
+- [<code>GET</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorites)
+- [<code>GET</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorite)
+- [<code>POST</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite)
+- [<code>PUT</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#put-favorite)
+- [<code>DELETE</code> /favorites/:id](hhttps://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite)
+- [<code>POST</code> /favorites/:id/restaurants](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite-restaurant)
+- [<code>DELETE</code> /favorites/:id/restaurants/:restaurantId](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite-restaurant)
 
 ##### Authentification
 Tous les appels sécurisés nécessitent le header `Authentication`.
