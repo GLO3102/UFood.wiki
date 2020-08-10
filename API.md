@@ -9,8 +9,8 @@
 - [<code>GET</code> /tokenInfo](https://github.com/GLO3102/UFood/wiki/API:-Token-info)
 
 ##### Restaurants
-- [<code>GET</code> /restaurants](https://github.com/wfortin/UBeat/wiki/2.4.1-Recherche-globale)
-- [<code>GET</code> /restaurants/:id](https://github.com/wfortin/UBeat/wiki/2.4.2-Recherche-par-album)
+- [<code>GET</code> /restaurants](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-restaurants)
+- [<code>GET</code> /restaurants/:id](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-restaurantsid)
 
 ##### Utilisateurs
 - [<code>GET</code> /users](https://github.com/wfortin/UBeat/wiki/2.5-Utilisateurs#get-users)
