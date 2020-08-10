@@ -34,7 +34,7 @@
 - [<code>GET</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorite)
 - [<code>POST</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite)
 - [<code>PUT</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#put-favorite)
-- [<code>DELETE</code> /favorites/:id](hhttps://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite)
+- [<code>DELETE</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite)
 - [<code>POST</code> /favorites/:id/restaurants](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite-restaurant)
 - [<code>DELETE</code> /favorites/:id/restaurants/:restaurantId](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite-restaurant)
 
