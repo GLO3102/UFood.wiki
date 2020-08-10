@@ -1,4 +1,4 @@
-#### <code>GET</code> /restaurants
+#### [<code>GET</code> /restaurants](get-restaurants)
 
 Permet de lister tous les restaurants enregistrés dans le service UFood.
 
@@ -54,7 +54,7 @@ Retourne la liste de tous les restaurants
 ]
 ```
 
-#### <code>GET</code> /restaurants/:id
+#### [<code>GET</code> /restaurants/:id](get-restaurantsid)
 
 Permet d'afficher le restaurant correspondant à l'`id` demandé.
 
