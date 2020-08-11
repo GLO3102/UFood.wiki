@@ -14,11 +14,11 @@
 
 ##### Utilisateurs
 - [<code>GET</code> /users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-users)
-- [<code>GET</code> /users/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-user)
-- [<code>GET</code> /users/:id/favorites](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-user-favorites)
-- [<code>GET</code> /search/users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-searchuser)
-- [<code>POST</code> /follow](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#post-user-follow)
-- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#delete-user-follow)
+- [<code>GET</code> /users/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-usersid)
+- [<code>GET</code> /users/:id/favorites](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-usersidfavorites)
+- [<code>GET</code> /search/users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-searchusers)
+- [<code>POST</code> /follow](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#post-follow)
+- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#delete-followid)
 
 ##### Visites de restaurants
 
@@ -31,12 +31,12 @@
 
 ##### Listes de restaurants favoris
 - [<code>GET</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorites)
-- [<code>GET</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorite)
-- [<code>POST</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite)
-- [<code>PUT</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#put-favorite)
-- [<code>DELETE</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite)
-- [<code>POST</code> /favorites/:id/restaurants](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorite-restaurant)
-- [<code>DELETE</code> /favorites/:id/restaurants/:restaurantId](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favorite-restaurant)
+- [<code>GET</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favoritesid)
+- [<code>POST</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favorites)
+- [<code>PUT</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#put-favoritesid)
+- [<code>DELETE</code> /favorites/:id](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favoritesid)
+- [<code>POST</code> /favorites/:id/restaurants](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#post-favoritesidrestaurants)
+- [<code>DELETE</code> /favorites/:id/restaurants/:restaurantId](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favoritesidrestaurantsrestaurantid)
 
 ##### Authentification
 Tous les appels sécurisés nécessitent le header `Authentication`.
