@@ -22,9 +22,6 @@
 
 ##### Visites de restaurants
 
-- [<code>GET</code> /restaurants/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
-- [<code>GET</code> /restaurants/visits/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
-- [<code>POST</code> /restaurants/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
 - [<code>GET</code> /users/:id/restaurants/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
 - [<code>GET</code> /users/:id/restaurants/visits/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
 - [<code>POST</code> /users/:id/restaurants/:id/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-userplaylists)
