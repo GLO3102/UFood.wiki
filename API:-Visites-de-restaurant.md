@@ -1,0 +1,80 @@
+#### [<code>GET</code> /users/:id/restaurants/visits](#get-restaurant-visits)
+
+Retourne la liste de restaurants visités par l'utilisateur correspondant à l'id `id`.
+
+###### Entrée
+
+>Token d'authentification nécessaire
+
+**Aucun paramètres**
+
+###### Sortie
+Retourne une liste de restaurants visités par l'utilisateur
+
+```JSON
+[
+    {
+        "visit_id": "12345",
+        "restaurant_id": "53ec122d27aafe77d8c37b8",
+        "comment": "very good restaurant",
+        "rating": 5,
+        "date": "2020-08-11T00:17:58Z"
+    }, {
+    ...
+    }
+]
+```
+
+#### [<code>GET</code> /users/:id/restaurants/visits/:visitId](#get-restaurant-visit)
+
+Retourne une seule visite correspondant à l'id `visitId` pour l'utilisateur correspondant à l'id `id`.
+
+###### Entrée
+
+>Token d'authentification nécessaire
+
+**Aucun paramètres**
+
+###### Sortie
+Retourne une seule visite de restaurant
+
+```JSON
+{
+    "id": "12345",
+    "restaurant_id": "53ec122d27aafe77d8c37b8",
+    "comment": "very good restaurant",
+    "rating": 5,
+    "date": "2020-08-11T00:17:58Z"
+}
+```
+
+#### [<code>POST</code> /users/:id/restaurants/visits](#post-restaurant-visit)
+
+Permet de créer une visite de restaurant pour l'utilisateur correspondant à l'id `id`.
+
+###### Entrée
+
+>Token d'authentification nécessaire
+
+`owner` _est seulement nécessaire pour utilisation sans token_
+
+```JSON
+{
+    "restaurant_id": "53ec122d27aafe77d8c37b8",
+    "comment": "very good restaurant",
+    "rating": 5,
+}
+```
+
+###### Sortie
+Retourne la visite de restaurant créée
+
+```JSON
+{
+    "id": "12345",
+    "restaurant_id": "53ec122d27aafe77d8c37b8",
+    "comment": "very good restaurant",
+    "rating": 5,
+    "date": "2020-08-11T00:17:58Z"
+}
+```
