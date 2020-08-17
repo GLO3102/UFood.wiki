@@ -11,6 +11,9 @@ Permet de lister tous les utilisateurs enregistrés dans le service UFood
 `limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
 Ex: `/users?limit=20`.
 
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/users?page=1`.
+
 `q` est le paramètre de recherche dans l'URL.
 Ex: `/users?q=vincent`.
 
@@ -18,13 +21,16 @@ Ex: `/users?q=vincent`.
 ###### Sortie
 Retourne la liste de tous les utilisateurs
 ```JSON
-[
-    {
-        "email": "john.smith@mail.com",
-        "name": "John Smith",
-        "id": "53ec122d27aafe77d8c37b8"
-    }
-]
+{
+   "items":[
+      {
+         "id":"5f39e2dbf7dbaa0004409a66",
+         "name":"vseguin",
+         "email":"test@test.com"
+      }
+   ],
+   "total":1
+}
 ```
 
 #### [<code>GET</code> /users/:id](#get-user)
