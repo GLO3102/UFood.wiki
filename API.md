@@ -16,7 +16,6 @@
 - [<code>GET</code> /users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-users)
 - [<code>GET</code> /users/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-usersid)
 - [<code>GET</code> /users/:id/favorites](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-usersidfavorites)
-- [<code>GET</code> /search/users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-searchusers)
 - [<code>POST</code> /follow](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#post-follow)
 - [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#delete-followid)
 
