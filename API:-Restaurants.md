@@ -11,6 +11,9 @@ Permet de lister tous les restaurants enregistrés dans le service UFood.
 `limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
 Ex: `/restaurants?limit=20`.
 
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/restaurants?page=1`.
+
 `q` est le paramètre de recherche dans l'URL.
 Ex: `/restaurants?q=tao`.
 
@@ -27,30 +30,33 @@ Ex: `/restaurants?q=3,2`.
 Retourne la liste de tous les restaurants
 ```JSON
 [
-    {
-        "name": "La Barberie",
-        "id": "53ec122d27aafe77d8c37b8",
-        "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
-        "tel": "(418) 522-4373",
-        "position": {
-           "lon": 46.8178912,
-           "lat": -71.2180951
-        },
-        "opening_hours": {
-           "monday": "12h-24h"
-           ...
-        },
-        "pictures": [
-           "picture.com",
-           ...
-        ],
-        "genres": [
-           "casual",
-           ...
-        ],
-        "price_range": 3,
-        "rating": 4.2
-    }
+    "items": [
+        {
+            "name": "La Barberie",
+            "id": "53ec122d27aafe77d8c37b8",
+            "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
+            "tel": "(418) 522-4373",
+            "position": {
+            "lon": 46.8178912,
+            "lat": -71.2180951
+            },
+            "opening_hours": {
+            "monday": "12h-24h"
+            ...
+            },
+            "pictures": [
+            "picture.com",
+            ...
+            ],
+            "genres": [
+            "casual",
+            ...
+            ],
+            "price_range": 3,
+            "rating": 4.2
+        }
+    ],
+    "total": 1
 ]
 ```
 
