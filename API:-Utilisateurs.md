@@ -58,33 +58,6 @@ Retourne l'utilisateur et ses followers/following
 }
 ```
 
-#### [<code>GET</code> /search/users](#get-searchuser)
-
-Permet de trouver un utilisateur par son nom ou une partie de son nom
-
-###### Entrée
-
->Token d'authentification nécessaire
-
-**Paramètres obligatoires**
-
-`q` est le paramètre de recherche dans l'URL.
-Par exemple pour rechercher pour l'utilisateur `John Smith` l'URL sera `/search/users?q=John%20Smith`.
-
->La requête doit être URL encodée [(Comment URL encoder en JavaScript)](http://stackoverflow.com/questions/332872/how-to-encode-a-url-in-javascript)
-
-###### Sortie
-Retourne une liste d'utilisateurs correspondants à la requête.
-```JSON
-[
-    {
-        "email": "john.smith@mail.com",
-        "name": "John Smith",
-        "id": "53ec122d27aafe77d8c37b8"
-    }
-]
-```
-
 #### [<code>GET</code> /users/:id/favorites](#get-user-favorites)
 
 Permet de lister tous les restaurants favoris d'un usager
