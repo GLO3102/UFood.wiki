@@ -12,18 +12,22 @@ Retourne les listes de restaurants favoris de **tous** les utilisateurs.
 Retourne une liste de restaurants favoris
 
 ```JSON
-[{
-    "restaurants": [],
-    "owner": {
-        "email": "name@mail.com",
-        "name": "username",
-        "id": "5678"
+[
+    "items": {
+        "restaurants": [],
+        "owner": {
+            "email": "name@mail.com",
+            "name": "username",
+            "id": "5678"
+        },
+        "name": "My super favorite list",
+        "id": "1234"
+        }, {
+        ...
+        }
     },
-    "name": "My super favorite list",
-    "id": "1234"
-}, {
- ...
-}]
+    "total": 2
+]
 ```
 
 #### [<code>GET</code> /favorites/:id](#get-favorite)
