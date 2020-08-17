@@ -6,7 +6,13 @@ Permet de lister tous les utilisateurs enregistrés dans le service UFood
 
 >Token d'authentification nécessaire
 
-**Aucun paramètres**
+**Paramètres facultatifs**
+
+`limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
+Ex: `/users?limit=20`.
+
+`q` est le paramètre de recherche dans l'URL.
+Ex: `/users?q=vincent`.
 
 
 ###### Sortie
