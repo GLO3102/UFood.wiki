@@ -23,7 +23,7 @@ Ex: `/restaurants?q=asian,casual`.
 `price_range` permet de filtrer par fourchette de prix. Il s'agit d'une liste séparée par des virgules.
 Ex: `/restaurants?price_range=3,2`.
 
-`lon`, `lat` et `z` permettent de chercher de manière géographique en spécifiant la position actuelle et le zoom désiré.
+`lon`, `lat` permettent de chercher de manière géographique en spécifiant la position actuelle et le zoom désiré.
 
 
 ###### Sortie
@@ -36,9 +36,11 @@ Retourne la liste de tous les restaurants
             "id": "53ec122d27aafe77d8c37b8",
             "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
             "tel": "(418) 522-4373",
-            "position": {
-            "lon": 46.8178912,
-            "lat": -71.2180951
+            "location": {
+               "type": "Point",
+               "coordinates": [
+                   -71.2180951, 46.8178912
+               ]
             },
             "opening_hours": {
             "monday": "12h-24h"
@@ -79,9 +81,11 @@ Retourne le restaurant
     "id": "53ec122d27aafe77d8c37b8",
     "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
     "tel": "(418) 522-4373",
-    "position": {
-        "lon": 46.8178912,
-        "lat": -71.2180951
+    "location": {
+        "type": "Point",
+        "coordinates": [
+            -71.2180951, 46.8178912
+        ]
     },
     "opening_hours": {
         "monday": "12h-24h"
