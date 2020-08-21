@@ -66,45 +66,39 @@ Retourne l'utilisateur et ses followers/following
 
 #### [<code>GET</code> /users/:id/favorites](#get-user-favorites)
 
-Permet de lister tous les restaurants favoris d'un usager
+Permet de lister tous les listes de restaurants favoris d'un usager
 
 ###### Entrée
 
 >Token d'authentification nécessaire
 
-**Aucun paramètres**
+**Paramètres facultatifs**
+
+`limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
+Ex: `/users/:id/favorites?limit=20`.
+
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/users/:id/favorites?page=1`.
 
 
 ###### Sortie
-Retourne la liste de tous les restaurants favoris d'un usager
+Retourne la liste de tous les listes de restaurants favoris d'un usager
 ```JSON
 [
-    {
-        "name": "La Barberie",
-        "id": "53ec122d27aafe77d8c37b8",
-        "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
-        "tel": "(418) 522-4373",
-        "position": {
-           "lon": 46.8178912,
-           "lat": -71.2180951
+    "items": {
+        "restaurants": [],
+        "owner": {
+            "email": "name@mail.com",
+            "name": "username",
+            "id": "5678"
         },
-        "opening_hours": {
-           "monday": "12h-24h"
-           ...
-        },
-        "pictures": [
-           "picture.com",
-           ...
-        ],
-        "genres": [
-           "casual",
-           ...
-        ],
-        "price_range": 3,
-        "rating": 4.2
-    }, {
-    ...
-    }
+        "name": "My super favorite list",
+        "id": "1234"
+        }, {
+        ...
+        }
+    },
+    "total": 2
 ]
 ```
 
