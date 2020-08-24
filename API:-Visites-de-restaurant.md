@@ -6,22 +6,30 @@ Retourne la liste de restaurants visités par l'utilisateur correspondant à l'i
 
 >Token d'authentification nécessaire
 
-**Aucun paramètres**
+**Paramètres facultatifs**
+
+`limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
+Ex: `/users/:id/restaurants/visits?limit=20`.
+
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/users/:id/restaurants/visits?page=1`.
 
 ###### Sortie
 Retourne une liste de restaurants visités par l'utilisateur
 
 ```JSON
 [
-    {
-        "id": "12345",
-        "restaurant_id": "53ec122d27aafe77d8c37b8",
-        "comment": "very good restaurant",
-        "rating": 5,
-        "date": "2020-08-11T00:17:58Z"
-    }, {
-    ...
-    }
+    "items": {
+            "id": "12345",
+            "restaurant_id": "53ec122d27aafe77d8c37b8",
+            "comment": "very good restaurant",
+            "rating": 5,
+            "date": "2020-08-11T00:17:58Z"
+        }, {
+        ...
+        }
+    },
+    "total": 2
 ]
 ```
 
