@@ -14,7 +14,7 @@ Retourne une liste de restaurants visités par l'utilisateur
 ```JSON
 [
     {
-        "visit_id": "12345",
+        "id": "12345",
         "restaurant_id": "53ec122d27aafe77d8c37b8",
         "comment": "very good restaurant",
         "rating": 5,
