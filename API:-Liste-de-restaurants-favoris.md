@@ -6,7 +6,13 @@ Retourne les listes de restaurants favoris de **tous** les utilisateurs.
 
 >Token d'authentification nécessaire
 
-**Aucun paramètres**
+**Paramètres facultatifs**
+
+`limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
+Ex: `/favorites?limit=20`.
+
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/favorites?page=1`.
 
 ###### Sortie
 Retourne une liste de restaurants favoris
