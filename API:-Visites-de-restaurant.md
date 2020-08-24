@@ -56,8 +56,6 @@ Permet de créer une visite de restaurant pour l'utilisateur correspondant à l'
 
 >Token d'authentification nécessaire
 
-`owner` _est seulement nécessaire pour utilisation sans token_
-
 ```JSON
 {
     "restaurant_id": "53ec122d27aafe77d8c37b8",
