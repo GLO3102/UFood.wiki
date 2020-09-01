@@ -1,6 +1,6 @@
 Bienvenue sur le wiki de UFood.
 
-### [UFood hébergé](https://ufood.herokuapp.com)
+### [UFood hébergé](https://ufoodapi.herokuapp.com/)
 
 ### [Exécuter UFood localement](https://github.com/GLO3102/UFood/wiki/Installation-locale-UFood)
 
