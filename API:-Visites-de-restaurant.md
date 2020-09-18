@@ -69,6 +69,7 @@ Permet de créer une visite de restaurant pour l'utilisateur correspondant à l'
     "restaurant_id": "53ec122d27aafe77d8c37b8",
     "comment": "very good restaurant",
     "rating": 5,
+    "date": "2020-08-11T00:17:58Z"
 }
 ```
 
