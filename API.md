@@ -23,7 +23,7 @@
 
 - [<code>GET</code> /users/:id/restaurants/visits](https://github.com/GLO3102/UFood/wiki/API:-Visites-de-restaurant#get-usersidrestaurantsvisits)
 - [<code>GET</code> /users/:id/restaurants/visits/:id](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#get-usersidrestaurantsvisitsvisitid)
-- [<code>POST</code> /users/:id/restaurants/:id/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#post-usersidrestaurantsvisits)
+- [<code>POST</code> /users/:id/restaurants/visits](https://github.com/GLO3102/UBeat/wiki/2.5-Utilisateurs#post-usersidrestaurantsvisits)
 
 ##### Listes de restaurants favoris
 - [<code>GET</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorites)
