@@ -103,3 +103,50 @@ Retourne le restaurant
     "rating": 4.2
 }
 ```
+
+#### [<code>GET</code> /restaurants/:id/visits](#get-restaurant-visits)
+
+Permet d'afficher les visites du restaurant correspondant à l'`id` demandé.
+
+###### Entrée
+
+>Token d'authentification nécessaire
+
+**Paramètres facultatifs**
+
+`limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
+Ex: `/restaurants?limit=20`.
+
+`page` représente la page demandée. (Valeur par défault de 0)
+Ex: `/restaurants?page=1`.
+
+###### Sortie
+Retourne le restaurant
+```JSON
+{
+    "name": "La Barberie",
+    "id": "53ec122d27aafe77d8c37b8",
+    "address": "310 Rue Saint-Roch, Québec, QC G1K 6S2",
+    "tel": "(418) 522-4373",
+    "location": {
+        "type": "Point",
+        "coordinates": [
+            -71.2180951, 46.8178912
+        ]
+    },
+    "opening_hours": {
+        "monday": "12h-24h"
+        ...
+    },
+    "pictures": [
+        "picture.com",
+        ...
+    ],
+    "genres": [
+        "casual",
+        ...
+    ],
+    "price_range": 3,
+    "rating": 4.2
+}
+```
