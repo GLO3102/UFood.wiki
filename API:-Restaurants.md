@@ -121,7 +121,7 @@ Ex: `/restaurants?limit=20`.
 Ex: `/restaurants?page=1`.
 
 ###### Sortie
-Retourne le restaurant
+Retourne les visites du restaurant
 ```JSON
 {
     "items": {
