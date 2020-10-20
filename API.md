@@ -11,6 +11,7 @@
 ##### Restaurants
 - [<code>GET</code> /restaurants](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-restaurants)
 - [<code>GET</code> /restaurants/:id](https://github.com/GLO3102/UFood/wiki/API:-Restaurants#get-restaurantsid)
+- [<code>GET</code> /restaurants/:id/visits](https://github.com/GLO3102/UFood/wiki)
 
 ##### Utilisateurs
 - [<code>GET</code> /users](https://github.com/GLO3102/UFood/wiki/API:-Utilisateurs#get-users)
@@ -24,6 +25,7 @@
 - [<code>GET</code> /users/:id/restaurants/visits](https://github.com/GLO3102/UFood/wiki/API:-Visites-de-restaurant#get-usersidrestaurantsvisits)
 - [<code>GET</code> /users/:id/restaurants/visits/:id](https://github.com/GLO3102/UFood/wiki/2.5-Utilisateurs#get-usersidrestaurantsvisitsvisitid)
 - [<code>POST</code> /users/:id/restaurants/visits](https://github.com/GLO3102/UFood/wiki/2.5-Utilisateurs#post-usersidrestaurantsvisits)
+- [<code>GET</code> /users/:id/restaurants/:id/visits](https://github.com/GLO3102/UFood/wiki)
 
 ##### Listes de restaurants favoris
 - [<code>GET</code> /favorites](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#get-favorites)
