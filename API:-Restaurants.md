@@ -115,10 +115,10 @@ Permet d'afficher les visites du restaurant correspondant à l'`id` demandé.
 **Paramètres facultatifs**
 
 `limit` donne le nombre de résultats maximums voulu. (Valeur par défault de 10)
-Ex: `/restaurants?limit=20`.
+Ex: `/restaurants/:id/visits?limit=20`.
 
 `page` représente la page demandée. (Valeur par défault de 0)
-Ex: `/restaurants?page=1`.
+Ex: `/restaurants/:id/visits?page=1`.
 
 ###### Sortie
 Retourne les visites du restaurant
