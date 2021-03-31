@@ -37,9 +37,9 @@
 - [<code>DELETE</code> /favorites/:id/restaurants/:restaurantId](https://github.com/GLO3102/UFood/wiki/API:-Liste-de-restaurants-favoris#delete-favoritesidrestaurantsrestaurantid)
 
 ##### Authentification
-Tous les appels sécurisés nécessitent le header `Authorization`.
+Tous les appels sécurisés nécessitent le header `authorization`.
 
-Ex: `"Authorization": <TOKEN>` ou `Authorization: Bearer <TOKEN>`
+Ex: `"authorization": <TOKEN>`
 
 Ajouter `/unsecure` devant tous les urls pour éviter d'avoir à passer un token d'accès.
 
