@@ -23,7 +23,7 @@ Ex: `/restaurants?q=asian,casual`.
 `price_range` permet de filtrer par fourchette de prix. Il s'agit d'une liste séparée par des virgules.
 Ex: `/restaurants?price_range=3,2`.
 
-`lon`, `lat` permettent de chercher de manière géographique en spécifiant la position actuelle et le zoom désiré.
+`lon`, `lat` permettent de chercher de manière géographique en spécifiant la position actuelle.
 
 
 ###### Sortie
