@@ -18,7 +18,7 @@ Ex: `/restaurants?page=1`.
 Ex: `/restaurants?q=tao`.
 
 `genres` permet de filtrer par genre de restaurants. Il s'agit d'une liste séparée par des virgules.
-Ex: `/restaurants?q=asian,casual`.
+Ex: `/restaurants?genres=asian,casual`.
 
 `price_range` permet de filtrer par fourchette de prix. Il s'agit d'une liste séparée par des virgules.
 Ex: `/restaurants?price_range=3,2`.
