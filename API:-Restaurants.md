@@ -29,7 +29,7 @@ Ex: `/restaurants?price_range=3,2`.
 ###### Sortie
 Retourne la liste de tous les restaurants
 ```JSON
-[
+{
     "items": [
         {
             "name": "La Barberie",
@@ -59,7 +59,7 @@ Retourne la liste de tous les restaurants
         }
     ],
     "total": 1
-]
+}
 ```
 
 #### [<code>GET</code> /restaurants/:id](#get-restaurantsid)
