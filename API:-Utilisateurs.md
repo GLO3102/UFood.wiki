@@ -51,6 +51,7 @@ Retourne l'utilisateur et ses followers/following
     "email": "john.smith@mail.com",
     "name": "John Smith",
     "id": "53ec122d27aafe77d8c37b8",
+    "rating": 4.3,
     "followers": [{
             "id": "53ec12122121afe77d8c37b8",
             "name": "Walter White",
